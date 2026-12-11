@@ -1,0 +1,23 @@
+# lv.sok.lv — Latvian ELI5 + Profi Living Story Course (BE850 Anchor)
+
+> Continuous Latvian story course (A1->B2) anchored on 850 Basic English concepts with LV/EN/RU bridge, garumzīmes audio, Baltic etymology, and active recall. Updated 2026-12-11.
+> Canonical language reference: https://lv.wikipedia.org/wiki/Latvie%C5%A1u_valoda
+
+## Latest Chapter (Ch 2 · A1)
+- [Septiņas kabatas un viens darbs — Seven Pockets and One Task](https://lv.sok.lv/chapters/chapter-02/)
+- BE850 words: make, put, seem, take, be, do
+
+## Primary Navigation
+- [Latest Chapter & Interactive Bridge](https://lv.sok.lv/)
+- [Course Archive (2 chapters)](https://lv.sok.lv/archive/)
+- [RSS](https://lv.sok.lv/rss.xml) | [Sitemap](https://lv.sok.lv/sitemap.xml)
+
+## Sibling Domains
+- https://www.sok.lv/ (Hub & Live Telemetry)
+- https://be850.sok.lv/ (Book850)
+- https://eli5.sok.lv/ (ELI5)
+- https://neural.sok.lv/ (Neural AI)
+- https://arcana.sok.lv/ (Arcana)
+- https://skychapter.sok.lv/ (Sky Chapter)
+- https://vita.sok.lv/ (Vita)
+- https://papersky.sok.lv/ (Paper Sky)
