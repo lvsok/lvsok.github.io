@@ -1,6 +1,6 @@
 # lv.sok.lv — Latvian ELI5 + Profi Living Story Course (BE850 Anchor)
 
-> Continuous Latvian story course (A1->B2) anchored on 850 Basic English concepts with LV/EN/RU bridge, garumzīmes audio, Baltic etymology, and active recall. Updated 2026-12-11.
+> Continuous Latvian story course (A1->B2) anchored on 850 Basic English concepts with LV/EN/RU bridge, garumzīmes audio, Baltic etymology, and active recall. Updated 2026-12-12.
 > Canonical language reference: https://lv.wikipedia.org/wiki/Latvie%C5%A1u_valoda
 
 ## Latest Chapter (Ch 3 · A1)
