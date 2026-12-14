@@ -1,15 +1,15 @@
 # lv.sok.lv — Latvian ELI5 + Profi Living Story Course (BE850 Anchor)
 
-> Continuous Latvian story course (A1->B2) anchored on 850 Basic English concepts with LV/EN/RU bridge, garumzīmes audio, Baltic etymology, and active recall. Updated 2026-12-13.
+> Continuous Latvian story course (A1->B2) anchored on 850 Basic English concepts with LV/EN/RU bridge, garumzīmes audio, Baltic etymology, and active recall. Updated 2026-12-14.
 > Canonical language reference: https://lv.wikipedia.org/wiki/Latvie%C5%A1u_valoda
 
-## Latest Chapter (Ch 4 · A1)
-- [Kustība pāri tiltiem un laikiem — Motion Across Bridges and Times](https://lv.sok.lv/chapters/chapter-04/)
-- BE850 words: about, across, after, against, among, at
+## Latest Chapter (Ch 5 · A1)
+- [Nodaļa 5: Starp tiltu, tirgu un kafejnīcu — Chapter 5: Between the Bridge, the Market, and the Café](https://lv.sok.lv/chapters/chapter-05/)
+- BE850 words: before, between, by, down, from, in
 
 ## Primary Navigation
 - [Latest Chapter & Interactive Bridge](https://lv.sok.lv/)
-- [Course Archive (4 chapters)](https://lv.sok.lv/archive/)
+- [Course Archive (5 chapters)](https://lv.sok.lv/archive/)
 - [RSS](https://lv.sok.lv/rss.xml) | [Sitemap](https://lv.sok.lv/sitemap.xml)
 
 ## Sibling Domains
