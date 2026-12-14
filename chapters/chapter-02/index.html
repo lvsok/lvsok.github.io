@@ -124,7 +124,7 @@
 <div class="quiz-item" data-correct="B" data-note="3rd person plural present of *darīt* is *dara*, paired with the reflexive possessive *savu*."><p><strong>Select the correct Latvian sentence for &quot;They do their work&quot;:</strong></p><div class="quiz-opts"><button type="button" class="qopt" data-opt="A">A) Viņi darīt viņu darbu.</button><button type="button" class="qopt" data-opt="B">B) Viņi dara savu darbu.</button><button type="button" class="qopt" data-opt="C">C) Viņi ir darbs.</button></div><p class="qmsg" aria-live="polite"></p></div>
 <div class="quiz-item" data-correct="B" data-note="*pile* with a short vowel means a drop, while *pīle* with a garumzīme means a duck."><p><strong>What happens if you say <em>pile</em> instead of <em>pīle</em>?</strong></p><div class="quiz-opts"><button type="button" class="qopt" data-opt="A">A) You say &quot;duck&quot; instead of &quot;drop&quot;</button><button type="button" class="qopt" data-opt="B">B) You say &quot;water drop&quot; instead of &quot;duck&quot;</button><button type="button" class="qopt" data-opt="C">C) Both words mean the same thing</button></div><p class="qmsg" aria-live="polite"></p></div>
 </section>
-<section class="card" id="lv-feedback" data-ch="2" data-webhook="" data-form-url="" data-form-fields="{}" data-issues="https://github.com/lvsok/lvsok.github.io/issues/new" aria-label="Lasītāju atsauksmes">
+<section class="card" id="lv-feedback" data-ch="2" data-webhook="https://script.google.com/macros/s/AKfycbxH0K0B2NeI--Ua0dNP6X5NJZj_kXI1JraukRHdiIP5z7BFrnLLf5gsqV-LmvxfYNjU/exec" data-form-url="" data-form-fields="{}" data-issues="https://github.com/lvsok/lvsok.github.io/issues/new" aria-label="Lasītāju atsauksmes">
 <h2>Palīdzi uzlabot kursu / Reader Feedback</h2>
 <p class="note">Pievienojies kursa pilnveidošanai (tikai <code>lv.sok.lv</code>): izvēlies vērtējumu vai pievieno īsu piezīmi par šo nodaļu.</p>
 <div class="fb-grid" role="group" aria-label="Nodaļas vērtējums">
@@ -256,7 +256,8 @@
           localStorage.setItem('lv_fb_log', JSON.stringify(arr));
         } catch (err) {}
         if (ghLink && baseGh) {
-          ghLink.href = baseGh + '?labels=lv-feedback&title=' + encodeURIComponent('LV Ch ' + ch + ': ' + chosen) + '&body=' + encodeURIComponent(noteVal || chosen);
+          var ghTitle = (ch === '0' ? 'LV Course: ' : 'LV Ch ' + ch + ': ') + chosen;
+          ghLink.href = baseGh + '?labels=lv-feedback&title=' + encodeURIComponent(ghTitle) + '&body=' + encodeURIComponent(noteVal || chosen);
         }
         var fParams = buildFormParams(noteVal);
         if (formLink && formUrl) {

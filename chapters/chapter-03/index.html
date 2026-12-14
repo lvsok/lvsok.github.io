@@ -116,7 +116,7 @@
 <div class="quiz-item" data-correct="C" data-note="Latvian forms the future tense with the *-s-* suffix (*teiks*), whereas *grib teikt* means &quot;wants to say.&quot;"><p><strong>How do you say &quot;He will say&quot; (future tense, not &quot;wants to say&quot;)?</strong></p><div class="quiz-opts"><button type="button" class="qopt" data-opt="A">A) Viņš grib teikt</button><button type="button" class="qopt" data-opt="B">B) Viņš saka</button><button type="button" class="qopt" data-opt="C">C) Viņš teiks</button></div><p class="qmsg" aria-live="polite"></p></div>
 <div class="quiz-item" data-correct="B" data-note="Stress stays on the first syllable in both words, so only the short *i* vs long *ī* distinguishes them."><p><strong>In the pair <em>pile</em> vs <em>pīle</em>, what changes the meaning from &quot;drop&quot; to &quot;duck&quot;?</strong></p><div class="quiz-opts"><button type="button" class="qopt" data-opt="A">A) Stress shifts to the second syllable</button><button type="button" class="qopt" data-opt="B">B) Vowel length on *i* vs *ī*</button><button type="button" class="qopt" data-opt="C">C) Palatalization of *l*</button></div><p class="qmsg" aria-live="polite"></p></div>
 </section>
-<section class="card" id="lv-feedback" data-ch="3" data-webhook="" data-form-url="" data-form-fields="{}" data-issues="https://github.com/lvsok/lvsok.github.io/issues/new" aria-label="Lasītāju atsauksmes">
+<section class="card" id="lv-feedback" data-ch="3" data-webhook="https://script.google.com/macros/s/AKfycbxH0K0B2NeI--Ua0dNP6X5NJZj_kXI1JraukRHdiIP5z7BFrnLLf5gsqV-LmvxfYNjU/exec" data-form-url="" data-form-fields="{}" data-issues="https://github.com/lvsok/lvsok.github.io/issues/new" aria-label="Lasītāju atsauksmes">
 <h2>Palīdzi uzlabot kursu / Reader Feedback</h2>
 <p class="note">Pievienojies kursa pilnveidošanai (tikai <code>lv.sok.lv</code>): izvēlies vērtējumu vai pievieno īsu piezīmi par šo nodaļu.</p>
 <div class="fb-grid" role="group" aria-label="Nodaļas vērtējums">
@@ -248,7 +248,8 @@
           localStorage.setItem('lv_fb_log', JSON.stringify(arr));
         } catch (err) {}
         if (ghLink && baseGh) {
-          ghLink.href = baseGh + '?labels=lv-feedback&title=' + encodeURIComponent('LV Ch ' + ch + ': ' + chosen) + '&body=' + encodeURIComponent(noteVal || chosen);
+          var ghTitle = (ch === '0' ? 'LV Course: ' : 'LV Ch ' + ch + ': ') + chosen;
+          ghLink.href = baseGh + '?labels=lv-feedback&title=' + encodeURIComponent(ghTitle) + '&body=' + encodeURIComponent(noteVal || chosen);
         }
         var fParams = buildFormParams(noteVal);
         if (formLink && formUrl) {

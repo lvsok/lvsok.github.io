@@ -8,7 +8,7 @@
 - BE850 words: before, between, by, down, from, in
 
 ## Primary Navigation
-- [Latest Chapter & Interactive Bridge](https://lv.sok.lv/)
+- [Course Home & Chapter Index](https://lv.sok.lv/)
 - [Course Archive (5 chapters)](https://lv.sok.lv/archive/)
 - [RSS](https://lv.sok.lv/rss.xml) | [Sitemap](https://lv.sok.lv/sitemap.xml)
 
