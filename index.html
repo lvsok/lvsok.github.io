@@ -138,7 +138,9 @@
     if (sendBtn) {
       sendBtn.addEventListener('click', function(){
         var noteVal = (document.getElementById('lv-fb-note').value || '').trim();
-        var rec = {chapter_num: Number(ch), rating: chosen, note: noteVal, page_url: location.href, submitted_at: new Date().toISOString()};
+        var slugVal = (ch === '0' ? 'home' : 'chapter-' + (ch.length < 2 ? '0' + ch : ch));
+        var chapterLbl = (ch === '0' ? 'Course Home' : 'Chapter ' + ch);
+        var rec = {chapter_num: Number(ch), chapter: chapterLbl, slug: slugVal, rating: chosen, note: noteVal, message: noteVal, page_url: location.href, user_agent: (navigator.userAgent || '').slice(0, 200), submitted_at: new Date().toISOString()};
         try {
           var arr = JSON.parse(localStorage.getItem('lv_fb_log') || '[]');
           arr.push(rec);
