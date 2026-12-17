@@ -1,15 +1,15 @@
 # lv.sok.lv — Latvian ELI5 + Profi Living Story Course (BE850 Anchor)
 
-> Continuous Latvian story course (A1->B2) anchored on 850 Basic English concepts with LV/EN/RU bridge, garumzīmes audio, Baltic etymology, and active recall. Updated 2026-12-16.
+> Continuous Latvian story course (A1->B2) anchored on 850 Basic English concepts with LV/EN/RU bridge, garumzīmes audio, Baltic etymology, and active recall. Updated 2026-12-17.
 > Canonical language reference: https://lv.wikipedia.org/wiki/Latvie%C5%A1u_valoda
 
-## Latest Chapter (Ch 7 · A1)
-- [Nodaļa 7: Dzīvā latviešu valoda — Chapter 7: Living Latvian Story](https://lv.sok.lv/chapters/chapter-07/)
-- BE850 words: up, with, as, for, of, till
+## Latest Chapter (Ch 8 · A1)
+- [Nodaļa 8: Dzīvā latviešu valoda — Chapter 8: Living Latvian Story](https://lv.sok.lv/chapters/chapter-08/)
+- BE850 words: than, a, the, all, any, every
 
 ## Primary Navigation
 - [Course Home & Chapter Index](https://lv.sok.lv/)
-- [Course Archive (7 chapters)](https://lv.sok.lv/archive/)
+- [Course Archive (8 chapters)](https://lv.sok.lv/archive/)
 - [RSS](https://lv.sok.lv/rss.xml) | [Sitemap](https://lv.sok.lv/sitemap.xml)
 
 ## Sibling Domains
