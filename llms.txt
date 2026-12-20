@@ -1,15 +1,15 @@
 # lv.sok.lv — Latvian ELI5 + Profi Living Story Course (BE850 Anchor)
 
-> Continuous Latvian story course (A1->B2) anchored on 850 Basic English concepts with LV/EN/RU bridge, garumzīmes audio, Baltic etymology, and active recall. Updated 2026-12-19.
+> Continuous Latvian story course (A1->B2) anchored on 850 Basic English concepts with LV/EN/RU bridge, garumzīmes audio, Baltic etymology, and active recall. Updated 2026-12-20.
 > Canonical language reference: https://lv.wikipedia.org/wiki/Latvie%C5%A1u_valoda
 
-## Latest Chapter (Ch 10 · A1)
-- [Nodaļa 10: Dzīvā latviešu valoda — Chapter 10: Living Latvian Story](https://lv.sok.lv/chapters/chapter-10/)
-- BE850 words: that, this, i, he, you, who
+## Latest Chapter (Ch 11 · A1)
+- [Nodaļa 11: Siltā tēja vai kafija — Chapter 11: Warm Tea or Coffee](https://lv.sok.lv/chapters/chapter-11/)
+- BE850 words: and, because, but, or, if, though
 
 ## Primary Navigation
 - [Course Home & Chapter Index](https://lv.sok.lv/)
-- [Course Archive (10 chapters)](https://lv.sok.lv/archive/)
+- [Course Archive (11 chapters)](https://lv.sok.lv/archive/)
 - [RSS](https://lv.sok.lv/rss.xml) | [Sitemap](https://lv.sok.lv/sitemap.xml)
 
 ## Sibling Domains
