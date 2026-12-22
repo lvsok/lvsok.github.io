@@ -2,14 +2,14 @@
 chapter_num: 13
 date: "2026-12-22"
 cefr: "A1"
-title_lv: "Nodaļa 13: Dzīvā latviešu valoda — Ceļš uz priekšu"
+title_lv: "Nodaļa 13: Ceļš uz priekšu"
 title_en: "Chapter 13: The Road Forward"
 be850_words: "ever, far, forward, here, near, now"
-grammar_focus: "Baltic case endings, verb tense balance & Vidus standard intonation"
+grammar_focus: "Invariant spatial & temporal adverbs (šeit, tuvu, tālu, tagad, jebkad) vs. directional movement (uz priekšu)"
 og_description: "Learn essential spatial and temporal adverbs in Latvian (here, near, far, forward, now, ever) with Anna and Jānis in winter Riga."
 ---
 
-# Nodaļa 13: Dzīvā latviešu valoda — Ceļš uz priekšu — Chapter 13: The Road Forward
+# Nodaļa 13: Ceļš uz priekšu — Chapter 13: The Road Forward
 
 ## Stāsts
 

@@ -5,7 +5,7 @@ cefr: "A1"
 title_lv: "Nodaļa 11: Siltā tēja vai kafija"
 title_en: "Chapter 11: Warm Tea or Coffee"
 be850_words: "and, because, but, or, if, though"
-grammar_focus: "Baltic case endings, verb tense balance & Vidus standard intonation"
+grammar_focus: "Coordinating & subordinating conjunctions (un, jo, bet, vai, ja, lai gan) with locative & accusative clause linking"
 og_description: "Master Latvian conjunctions un, jo, bet, vai, ja, and lai gan with Anna and Jānis through trilingual story beats, phonetics, and Baltic grammar."
 ---
 

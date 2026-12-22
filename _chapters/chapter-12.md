@@ -2,14 +2,14 @@
 chapter_num: 12
 date: "2026-12-21"
 cefr: "A1"
-title_lv: "Dzīvā latviešu valoda"
-title_en: "Living Latvian Story"
+title_lv: "Nodaļa 12: Kur, kad un kāpēc lietainā Rīgā?"
+title_en: "Chapter 12: Where, When, and Why in Rainy Riga?"
 be850_words: "while, how, when, where, why, again"
-grammar_focus: "Baltic case endings, verb tense balance & Vidus standard intonation"
+grammar_focus: "Question & time adverbs (kur, kad, kā, kāpēc, kamēr, atkal) forming subordinate clauses without subject-verb inversion"
 og_description: "Master Latvian question and time words (kā, kad, kur, kāpēc, kamēr, atkal) with Anna and Jānis in Riga."
 ---
 
-# Dzīvā latviešu valoda — Living Latvian Story
+# Nodaļa 12: Kur, kad un kāpēc lietainā Rīgā? — Chapter 12: Where, When, and Why in Rainy Riga?
 
 ## Stāsts
 

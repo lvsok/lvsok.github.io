@@ -5,7 +5,7 @@ cefr: "A1"
 title_lv: "Nodaļa 5: Starp tiltu, tirgu un kafejnīcu"
 title_en: "Chapter 5: Between the Bridge, the Market, and the Café"
 be850_words: "before, between, by, down, from, in"
-grammar_focus: "Baltic case endings, verb tense balance & Vidus standard intonation"
+grammar_focus: "Locative long-vowel endings (-ā/-ē/-ī/-ū) & prepositional case government (pirms/no/pie + Gen., starp + Acc.)"
 og_description: "Learn Latvian prepositions before, between, by, down, from, and in through a morning story in Latvia, case endings, and EN-LV-RU bridges."
 ---
 

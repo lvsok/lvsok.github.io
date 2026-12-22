@@ -2,14 +2,14 @@
 chapter_num: 7
 date: "2026-12-16"
 cefr: "A1"
-title_lv: "Nodaļa 7: Dzīvā latviešu valoda"
-title_en: "Chapter 7: Living Latvian Story"
+title_lv: "Nodaļa 7: Augšup uz kluso kafejnīcu"
+title_en: "Chapter 7: Up to the Quiet Café"
 be850_words: "up, with, as, for, of, till"
-grammar_focus: "Baltic case endings, verb tense balance & Vidus standard intonation"
+grammar_focus: "Genitive ('of') & dative ('for') noun endings without helper prepositions, plus ar (instrumental) & līdz (till)"
 og_description: "Master Latvian prepositions (up, with, as, for, of, till) and Baltic case endings with Anna and Jānis in Chapter 7 with EN/RU bridges."
 ---
 
-# Nodaļa 7: Dzīvā latviešu valoda — Chapter 7: Living Latvian Story
+# Nodaļa 7: Augšup uz kluso kafejnīcu — Chapter 7: Up to the Quiet Café
 
 ## Stāsts
 

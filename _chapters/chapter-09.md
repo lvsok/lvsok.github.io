@@ -5,7 +5,7 @@ cefr: "A1"
 title_lv: "Nedaudz un daudz: Cits rīts tirgū"
 title_en: "A Little and A Lot: Another Morning at the Market"
 be850_words: "little, much, no, other, some, such"
-grammar_focus: "Baltic case endings, verb tense balance & Vidus standard intonation"
+grammar_focus: "Uninflected quantifiers (daudz, maz + Genitive plural) vs. declinable determiners (daži, cits, tāds, nekāds)"
 og_description: "Explore Latvian quantifiers and demonstratives with Anna and Jānis at the Riga Central Market."
 ---
 

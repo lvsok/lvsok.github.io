@@ -2,14 +2,14 @@
 chapter_num: 8
 date: "2026-12-17"
 cefr: "A1"
-title_lv: "Nodaļa 8: Dzīvā latviešu valoda"
-title_en: "Chapter 8: Living Latvian Story"
+title_lv: "Nodaļa 8: Rīgas veikals un katras dienas vārds"
+title_en: "Chapter 8: The Riga Shop and Every Day's Word"
 be850_words: "than, a, the, all, any, every"
-grammar_focus: "Baltic case endings, verb tense balance & Vidus standard intonation"
+grammar_focus: "Definite vs. indefinite adjective endings (replacing English a/the), comparisons with nekā, & quantifiers visi/katrs/jebkurš"
 og_description: "Explore Chapter 8 of lv.sok.lv: living Latvian story integrating BE850 core concepts like than, a, the, all, any, every with precise Baltic grammar."
 ---
 
-# Nodaļa 8: Dzīvā latviešu valoda — Chapter 8: Living Latvian Story
+# Nodaļa 8: Rīgas veikals un katras dienas vārds — Chapter 8: The Riga Shop and Every Day's Word
 
 ## Stāsts
 1. **LV:** Anna un Jānis turpina ikdienas gaitas Rīgā, kur **all** (visi) cilvēki steidzas uz darbu.

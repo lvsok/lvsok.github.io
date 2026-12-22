@@ -4,7 +4,7 @@
 > Canonical language reference: https://lv.wikipedia.org/wiki/Latvie%C5%A1u_valoda
 
 ## Latest Chapter (Ch 13 · A1)
-- [Nodaļa 13: Dzīvā latviešu valoda — Ceļš uz priekšu — Chapter 13: The Road Forward](https://lv.sok.lv/chapters/chapter-13/)
+- [Nodaļa 13: Ceļš uz priekšu — Chapter 13: The Road Forward](https://lv.sok.lv/chapters/chapter-13/)
 - BE850 words: ever, far, forward, here, near, now
 
 ## Primary Navigation

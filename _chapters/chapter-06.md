@@ -5,7 +5,7 @@ cefr: "A1"
 title_lv: "Nodaļa 6: Cauri parkam uz bibliotēku"
 title_en: "Chapter 6: Through the Park to the Library"
 be850_words: "off, on, over, through, to, under"
-grammar_focus: "Baltic case endings, verb tense balance & Vidus standard intonation"
+grammar_focus: "Dual-case preposition uz (Gen. static 'on' vs. Acc. motion 'to') & singular-to-plural dative shift (cauri, pāri, zem)"
 og_description: "Learn Latvian prepositions off, on, over, through, to, and under with Anna and Jānis in Riga, plus Baltic cases, garumzīmes, and active recall."
 ---
 

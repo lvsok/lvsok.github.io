@@ -2,14 +2,14 @@
 chapter_num: 10
 date: "2026-12-19"
 cefr: "A1"
-title_lv: "Nodaļa 10: Dzīvā latviešu valoda"
-title_en: "Chapter 10: Living Latvian Story"
+title_lv: "Nodaļa 10: Kurš pērk šo maizi tirgū?"
+title_en: "Chapter 10: Who Is Buying This Bread at the Market?"
 be850_words: "that, this, i, he, you, who"
-grammar_focus: "Baltic case endings, verb tense balance & Vidus standard intonation"
+grammar_focus: "Demonstrative pronouns (šis/tas) & personal/relative pronouns (es, tu, viņš, kas/kurš) across gender and case"
 og_description: "Explore living Latvian in Chapter 10 focusing on demonstratives and pronouns (that, this, I, he, you, who) within everyday dialogues."
 ---
 
-# Nodaļa 10: Dzīvā latviešu valoda — Chapter 10: Living Latvian Story
+# Nodaļa 10: Kurš pērk šo maizi tirgū? — Chapter 10: Who Is Buying This Bread at the Market?
 
 ## Stāsts
 1. **LV:** Es un tu runājam par to, kas notiek šajā dienā.
