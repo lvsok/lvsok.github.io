@@ -1,15 +1,15 @@
 # lv.sok.lv — Latvian ELI5 + Profi Living Story Course (BE850 Anchor)
 
-> Continuous Latvian story course (A1->B2) anchored on 850 Basic English concepts with LV/EN/RU bridge, garumzīmes audio, Baltic etymology, and active recall. Updated 2026-12-23.
+> Continuous Latvian story course (A1->B2) anchored on 850 Basic English concepts with LV/EN/RU bridge, garumzīmes audio, Baltic etymology, and active recall. Updated 2026-12-24.
 > Canonical language reference: https://lv.wikipedia.org/wiki/Latvie%C5%A1u_valoda
 
-## Latest Chapter (Ch 14 · A1)
-- [Nodaļa 14: Dzīvā latviešu valoda — Chapter 14: Living Latvian Story](https://lv.sok.lv/chapters/chapter-14/)
-- BE850 words: out, still, ten, there, together, well
+## Latest Chapter (Ch 15 · A1)
+- [Nodaļa 15: Dzīvā latviešu valoda — Chapter 15: Living Latvian Story](https://lv.sok.lv/chapters/chapter-15/)
+- BE850 words: almost, enough, even, not, only, quite
 
 ## Primary Navigation
 - [Course Home & Chapter Index](https://lv.sok.lv/)
-- [Course Archive (14 chapters)](https://lv.sok.lv/archive/)
+- [Course Archive (15 chapters)](https://lv.sok.lv/archive/)
 - [RSS](https://lv.sok.lv/rss.xml) | [Sitemap](https://lv.sok.lv/sitemap.xml)
 
 ## Sibling Domains
