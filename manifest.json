@@ -1,0 +1,39 @@
+{
+  "name": "LV Story — Latvian Course",
+  "short_name": "LV Story",
+  "description": "Latvian ELI5+Profi living narrative course anchored on 850 Basic English concepts: LV/EN/RU tap bridge, garumzīmes audio, etymology, and active recall.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "lv",
+  "theme_color": "#0E0D14",
+  "background_color": "#0E0D14",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
