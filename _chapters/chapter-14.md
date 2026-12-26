@@ -2,14 +2,14 @@
 chapter_num: 14
 date: "2026-12-23"
 cefr: "A1"
-title_lv: "Nodaļa 14: Dzīvā latviešu valoda"
-title_en: "Chapter 14: Living Latvian Story"
-be850_words: "out, still, ten, there, together, well"
+title_lv: "Nodaļa 14: Kopā laukā pie Daugavas"
+title_en: "Chapter 14: Together Out by the Daugava"
+be850_words: "out, still, then, there, together, well"
 grammar_focus: "Chapter 14 (A1) Latvian syntax & case patterns for out, still, then, there, together, well"
 og_description: "Explore living Latvian at A1 with BE850 core operations: out, still, then, there, together, well, anchored in daily Baltic life."
 ---
 
-# Nodaļa 14: Dzīvā latviešu valoda — Chapter 14: Living Latvian Story
+# Nodaļa 14: Kopā laukā pie Daugavas — Chapter 14: Together Out by the Daugava
 
 ## Stāsts
 1. **LV:** Anna un Jānis ir kopā šeit un tagad, runājot par savu ceļojumu Latvijā.
