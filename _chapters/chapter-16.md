@@ -2,14 +2,14 @@
 chapter_num: 16
 date: "2026-12-25"
 cefr: "A1"
-title_lv: "Nodaļa 16: Dzīvā latviešu valoda"
-title_en: "Chapter 16: Living Latvian Story"
+title_lv: "Nodaļa 16: No ziemeļu aukstuma uz dienvidu sauli"
+title_en: "Chapter 16: From Northern Cold to Southern Sun"
 be850_words: "so, very, tomorrow, yesterday, north, south"
 grammar_focus: "Latvian syntax & case patterns for so, very, tomorrow, yesterday, north, south"
 og_description: "Learn how to use time and direction expressions in Latvian with our 16th chapter on everyday living."
 ---
 
-# Nodaļa 16: Dzīvā latviešu valoda — Chapter 16: Living Latvian Story
+# Nodaļa 16: No ziemeļu aukstuma uz dienvidu sauli — Chapter 16: From Northern Cold to Southern Sun
 
 ## Stāsts
 
