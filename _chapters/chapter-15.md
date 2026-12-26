@@ -2,14 +2,14 @@
 chapter_num: 15
 date: "2026-12-24"
 cefr: "A1"
-title_lv: "Nodaļa 15: Dzīvā latviešu valoda"
-title_en: "Chapter 15: Living Latvian Story"
+title_lv: "Nodaļa 15: Gandrīz gatava maize un pietiekami laika"
+title_en: "Chapter 15: Bread Almost Ready and Enough Time"
 be850_words: "almost, enough, even, not, only, quite"
 grammar_focus: "Latvian syntax & case patterns for almost, enough, even, not, only, quite"
 og_description: "Explore living Latvian story Chapter 15 covering BE850 concepts like almost, enough, even, not, only, and quite with full trilingual EN-LV-RU support."
 ---
 
-# Nodaļa 15: Dzīvā latviešu valoda — Chapter 15: Living Latvian Story
+# Nodaļa 15: Gandrīz gatava maize un pietiekami laika — Chapter 15: Bread Almost Ready and Enough Time
 
 ## Stāsts
 1. **LV:** Anna un Jānis ir tur pat kopā, un viņiem vēl ir labi.
