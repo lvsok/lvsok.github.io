@@ -1,15 +1,15 @@
 # lv.sok.lv — Latvian ELI5 + Profi Living Story Course (BE850 Anchor)
 
-> Continuous Latvian story course (A1->B2) anchored on 850 Basic English concepts with LV/EN/RU bridge, garumzīmes audio, Baltic etymology, and active recall. Updated 2027-01-01.
+> Continuous Latvian story course (A1->B2) anchored on 850 Basic English concepts with LV/EN/RU bridge, garumzīmes audio, Baltic etymology, and active recall. Updated 2027-01-02.
 > Canonical language reference: https://lv.wikipedia.org/wiki/Latvie%C5%A1u_valoda
 
-## Latest Chapter (Ch 23 · A2)
-- [Siltā maize, dziļa elpa un brālis vecajā ēkā — Warm Bread, Deep Breath, and Brother in the Old Building](https://lv.sok.lv/chapters/chapter-23/)
-- BE850 words: bread, breath, brother, building, burn, burst
+## Latest Chapter (Ch 24 · A2)
+- [Bizness, maize un baltais audekls studijā — Business, Butter, and the White Canvas in the Studio](https://lv.sok.lv/chapters/chapter-24/)
+- BE850 words: business, butter, canvas, care, cause, chalk
 
 ## Primary Navigation
 - [Course Home & Chapter Index](https://lv.sok.lv/)
-- [Course Archive (23 chapters)](https://lv.sok.lv/archive/)
+- [Course Archive (24 chapters)](https://lv.sok.lv/archive/)
 - [RSS](https://lv.sok.lv/rss.xml) | [Sitemap](https://lv.sok.lv/sitemap.xml)
 
 ## Sibling Domains
